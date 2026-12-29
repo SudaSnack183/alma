@@ -27716,6 +27716,7 @@ Do NOT include any explanation, just output the title directly.${
                         threshold: 0, // Get top candidates regardless of score
                         userIds: memoryLinkedIds,
                         ownOnly: memoryGuest,
+                        skipAccessUpdate: true,
                     });
 
                     if (candidates.length === 0) {
@@ -27881,6 +27882,7 @@ Be precise - only select memories that truly match what the user wants to delete
                 threshold: 0.3, // Lower threshold to catch potentially related memories
                 userIds: memoryLinkedIds,
                 ownOnly: memoryGuest,
+                skipAccessUpdate: true,
             });
 
             // Filter to only temporary memories
